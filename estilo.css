@@ -1,0 +1,21 @@
+:root {
+
+    --verde: rgb(0, 0, 0);
+    --fundo: rgb(44, 44, 223);
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+h1 {
+    text-align: center;
+    color: var("verde");
+    background-color: var(--fundo);
+    margin: 10px 10px;
+}
